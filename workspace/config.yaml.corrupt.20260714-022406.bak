@@ -1,0 +1,17 @@
+# 默认类型：MiniMax Coding Plan（国内端点，Anthropic 兼容�?# - key 从系统环境变�?MINIMAX_API_KEY 读取（不写入本文件，避免硬编码密钥）
+# - base_url 指向国内端点 api.minimaxi.com（跨国链路自动降级）
+model:
+  provider: custom
+  default: Qwen/Qwen3-32B
+  base_url: https://api.siliconflow.cn/v1
+
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
+custom_providers:
+  - name: siliconflow
+    base_url: https://api.siliconflow.cn/v1
+    key_env: OPENAI_API_KEY
+    default_model: Qwen/Qwen3-32B
